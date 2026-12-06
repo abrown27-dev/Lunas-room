@@ -1,0 +1,41 @@
+body {
+	margin: 0; 
+	padding: 0;
+	background-color: #ffffff;
+	}
+
+body {
+	font-size: 11px;
+	line-height: 18px;
+	font-family: verdana, sans-serif;
+	text-decoration: none;
+	color: #333333;
+	}
+
+/* ------------------------------------------------------------------ */
+
+a:link {
+	font: 11px/18px verdana, sans-serif;
+	text-decoration: none; 
+	color: #cc3333;
+	}
+	
+a:visited {
+	font: 11px/18px verdana, sans-serif; 
+	text-decoration: none; 
+	color: #3333cc;
+	}
+
+a:hover {
+	font: 11px/18px verdana, sans-serif;
+	text-decoration: underline;
+	color: #33cc33;
+	}
+	
+a:active {
+	font: 11px/18px verdana, sans-serif;
+	text-decoration: none; 
+	color: #ffffff;
+	}
+
+/* ------------------------------------------------------------------ */

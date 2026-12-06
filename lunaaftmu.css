@@ -1,0 +1,70 @@
+.square{ 
+    width: 200px;
+    height: 100px;
+    background-color:olive;
+    border: 1px solid #0000;
+    padding:20px;
+}
+
+#mutodo{
+ 
+ font-size: 30px; 
+    text-decoration: line-through;
+    text-decoration-color: purple;
+}
+
+.hover-effect:hover {
+	color: #fff;
+	background:orange;
+}
+
+#breakytodo{
+    color: orange;
+    text-decoration: line-through;
+    text-decoration-color: purple;
+}
+
+#logo{
+   position: absolute;
+    top:30px;
+    right:30px;
+}
+.button{
+    
+    background-color: olive;
+    color:white;
+    padding:10px 20px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    text-decoration: none;
+    margin-top: 200px;
+}
+
+.button2{
+    
+    background-color: olive;
+    color:white;
+    padding:10px 20px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    text-decoration: none;
+    margin-top: 200px;
+}
+
+
+#lunaaftmu{
+    position: absolute;
+     margin-right: 200px;
+   
+}
+#mu{
+  display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden; 
+    transform:translate(0px,30px);
+    
+}
+

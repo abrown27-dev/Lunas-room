@@ -1,0 +1,78 @@
+.square{ 
+    width: 200px;
+    height: 100px;
+    background-color:olive;
+    border: 1px solid #0000;
+    padding:20px;
+}
+
+#mutodo{
+ 
+ font-size: 30px;   
+}
+
+.hover-effect:hover {
+	color: #fff;
+	background:orange;
+}
+
+#breakytodo{
+    color: orange;
+    text-decoration: line-through;
+    text-decoration-color: purple;
+}
+
+#logo{
+   position: absolute;
+    top:30px;
+    right:30px;
+}
+
+
+#lunawtf{
+    position: absolute;
+     margin-right: 380px;
+   
+}
+
+.speech-bubble{
+ position: relative;
+    right:530px;
+    top:-155px;
+	background-color: #f7f7f7;
+	border: 1px solid #ccc;
+	padding: 10px;
+	border-radius: 10px;
+   
+    
+}
+
+.speech-bubble::before {
+	content: "";
+	position: absolute;
+	top: 50%;
+	left: -20px;
+	transform: translateY(-50%);
+	border-top: 10px solid;
+	border-right: 20px solid #f7f7f7;
+}    
+
+.speech-bubble p {
+	margin: 0;
+	padding: 0;
+	font-size: 18px;
+	font-family: Arial, sans-serif;
+}
+
+
+
+
+#mu{
+  display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden; 
+    transform:translate(88px,30px);
+    
+}
+

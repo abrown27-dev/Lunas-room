@@ -1,0 +1,123 @@
+body{
+    background-color: orange;
+}    
+
+#page-flex {
+    display: flex;
+    flex-direction: column;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 95vw;
+}
+
+#breakfast {
+    /* this is where in the html we've placed the table and the pancakes*/
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border:5px solid;
+        border-color:olive;
+    overflow: hidden;
+    height: 1000px;
+    width: 1300px;
+    transform: translate(0px,220px);
+   
+    
+}
+
+.square{ 
+    width: 200px;
+    height: 100px;
+    background-color:olive;
+    border: 1px solid #0000;
+    padding:20px;
+}
+
+#breakytodo{
+ font-size: 30px;
+    
+}
+
+
+.hover-effect:hover {
+	color: #fff;
+	background:orange;
+}
+
+
+
+#pancake {
+    position: absolute;
+    height:175px; 
+    width: auto;
+    margin-top: 0;
+    margin-bottom: 12rem;
+    margin-right: 9rem;
+    box-shadow: 0 0 10px green;
+    
+  
+}
+
+#ate{
+    position: absolute;
+    height:175px; 
+    width: 295.36px;
+    margin-top: 0;
+    margin-bottom: 12rem;
+    margin-right:9rem;
+    
+}
+#bacon {
+    position: absolute;
+    height: 8rem; 
+    width: auto;
+    margin-left: 2rem;
+    margin-bottom: 6rem;
+}
+
+#eggs {
+    position: absolute;
+    height: 6rem; 
+    width: auto;
+    margin-left: 25rem;
+    margin-bottom: 8rem;
+    
+}
+
+#donut {
+   position: absolute;
+    height: 6rem; 
+    width: auto;
+   margin-left:49rem;
+    margin-bottom: 7rem;
+    
+    
+    
+}
+
+#oj {
+  position: absolute;
+    height: 11rem; 
+    width: auto;
+   margin-right:37rem;
+    margin-bottom: 20rem;
+     
+    
+}
+
+#logodiv{
+    position:relative;
+display: flex;
+align-items: center;
+justify-content: center;
+
+   
+    
+}
+
+#logo{
+    position: absolute;
+    height:15rem;
+    margin-left: 1300px;
+    margin-bottom:2000px;
+}
